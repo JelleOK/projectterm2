@@ -18,6 +18,7 @@ export default function Home() {
   const [draft,setDraft]=useState<Assignment>(seed);
   const [ready,setReady]=useState(false);
   const [notice,setNotice]=useState("");
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- Hydrate persisted demo data after mount; server rendering must start from the synthetic seed.
   useEffect(()=>{ try { const raw=localStorage.getItem(key); if(raw){ const parsed=JSON.parse(raw) as Assignment; const checked=assignmentSchema.safeParse(parsed); if(checked.success) setAssignment({...checked.data,status:parsed.status,version:parsed.version}); } } catch { setNotice("Saved demo data could not be read; showing the synthetic example."); } setReady(true); },[]);
   useEffect(()=>{ if(ready) localStorage.setItem(key,JSON.stringify(assignment)); },[assignment,ready]);
   const updateRule=(index:number,patch:Partial<PolicyRule>)=>setDraft(d=>({...d,rules:d.rules.map((r,i)=>i===index?{...r,...patch}:r)}));
