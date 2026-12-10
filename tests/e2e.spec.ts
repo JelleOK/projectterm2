@@ -6,7 +6,7 @@ test('lecturer publishes assignment rules that the student can read', async ({ p
   await page.getByRole('button', { name: /Explore teacher demo/ }).click();
   await expect(page.getByRole('heading', { name: 'Teacher workspace' })).toBeVisible();
   await page.getByRole('button', { name: /Publish assignment/ }).click();
-  await expect(page.getByRole('status', { name: 'Published' })).toBeVisible();
+  await expect(page.getByRole('status')).toContainText('Assignment and policy published');
   await page.getByRole('button', { name: 'Student', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Student portal' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Academic writing task' })).toBeVisible();
