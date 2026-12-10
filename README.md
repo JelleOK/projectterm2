@@ -1,48 +1,50 @@
 # Super Intelligence
 
-Group project repository for Sofiia Tiahun, Jelle Schwarz, and Quinten van Ingen (AI for Good, Term 2).
+Group project repository for Sofiia Tiahun, Jelle Schwarz and Quinten van Ingen (AI for Good, Term 2).
 
-## Agreed project direction
+## Current project direction
 
-The team is proceeding with a **shared student–lecturer workflow for responsible AI use in a written assignment**. It connects assignment-specific rules, student questions and teacher clarifications, AI-use disclosure, submission, contextual human review, and educational feedback.
+The team is developing a **shared student–lecturer workflow for responsible AI use in a written assignment**. It connects assignment-specific rules, student questions and teacher clarifications, AI-use disclosure, submission, contextual human review and educational feedback.
 
-AI supports policy-grounded guidance and learning-oriented review. Lecturer judgment remains central. Detection is experimental research only; a score must never be treated as proof of authorship, misconduct, or actual AI contribution.
+AI supports policy-grounded guidance and learning-oriented review. Lecturer judgment remains central. Detection is experimental research only; a score must never be treated as proof of authorship, misconduct or actual AI contribution.
 
-The project proposal and team contract contain earlier framings, including assignment analysis and an AI checker. Keep those as source history, and align the current plan with the supervisor so its AI role, scope, data, and evaluation reflect this direction. The product vision is a proposed design; its personas, journey, mockups, and example findings are not validated user research.
+Earlier proposal/team-contract framings remain available as source history. The journey, personas, mockups and proposed benefits are design hypotheses until validated. The current scope and approval status must be checked against dated evidence and supervisor feedback.
+
+## Start here
+
+1. [Planning guide](Planning/README.md) — how to use the plan and weekly records.
+2. [Weekly deliverables and milestones, Weeks 11–20](Planning/Weekly%20Deliverables.md) — outputs A01–A33, priority, dependencies, completion checks, milestone gates, software baseline and course deadlines.
+3. [Weekly Progress index](Weekly%20Progress/README.md) — actual work and evidence by week; planned work is not marked complete by default.
+4. [Project alignment and open decisions](General%20project%20outline/Project%20Alignment%20and%20Open%20Decisions.md) — scope, feasibility, research and supervisor questions.
 
 ## Repository map
 
-- [General project outline](General%20project%20outline/README.md) — source documents and how they relate.
-- [Weekly progress](Weekly%20Progress/) — evidence, decisions, deliverables, and meeting notes for Weeks 11–20.
-- [Project alignment and research questions](General%20project%20outline/Project%20Alignment%20and%20Open%20Decisions.md) — open questions and evidence to collect.
+| Folder / file | Use it for |
+| --- | --- |
+| [General project outline](General%20project%20outline/README.md) | Original project framing, proposal, team contract and source material. |
+| [Planning](Planning/README.md) | Forward plan, milestones, requirements and weekly planning conventions. |
+| [Research](Research/) | Problem context, competitor intelligence and research evidence. |
+| [Product Design](Product%20Design/) | User journeys, service blueprint and prototype design criteria. |
+| [Weekly Progress](Weekly%20Progress/README.md) | Actual progress, decisions, contributions, meetings and evidence for Weeks 11–20. |
+
+Keep source documents, assumptions, collected participant evidence, team decisions and supervisor approval distinguishable. Use links rather than keeping conflicting copies of the same living document. Do not commit secrets, identifiable participant data or private student work.
 
 ## Course checkpoints
 
-- Week 11: draft plan and supervisor questions.
-- Week 12: final 2–4 page plan and 5-minute pitch; supervisor approval.
-- Week 13 or 14: mid-term findings, early prototype/concept, and feedback questions.
-- Weeks 15–17: build, test with users/stakeholders, improve.
-- Friday of Week 18 (22 January 2027): final presentation and demo. The product and Design Thinking documentation must be in GitHub before presenting.
-- Week 19: grading. Week 20: resit if needed.
-
-Week pages are planning and evidence templates; they do not claim that a milestone has been completed or approved.
+- **Week 11:** draft plan and supervisor questions.
+- **Week 12:** final 2–4 page plan and 5-minute pitch; supervisor approval.
+- **Week 13 or 14:** mid-term findings, early concept/prototype and feedback questions.
+- **Weeks 15–17:** build, test with users/stakeholders and improve.
+- **Friday of Week 18 (22 January 2027):** final group presentation and demo. Final product and Design Thinking evidence must be in GitHub before presenting.
+- **Individual report/video:** criteria list Monday 18 January 2027, 23:59; each member verifies their own submission instructions.
+- **Week 19:** grading. **Week 20:** resit if needed; verify official instructions and deadline.
 
 ## Design Thinking evidence
 
-1. **Empathize** — interviews and stakeholder context, collected before showing the prototype.
+1. **Empathize** — stakeholder context and interviews before showing the proposed solution.
 2. **Define** — evidence-based problem statement and target users.
-3. **Ideate** — multiple ideas, comparison, and rationale for the chosen workflow.
-4. **Prototype** — a reviewable student–lecturer assignment journey.
-5. **Test** — user/stakeholder walkthroughs, observed issues, and resulting improvements.
+3. **Ideate** — alternatives, comparison and rationale for the selected workflow.
+4. **Prototype** — reviewable student–lecturer assignment journey.
+5. **Test** — walkthroughs, observed issues and resulting improvements.
 
-## Rubric reminders
-
-Meet all three knock-out requirements: supervisor-approved plan, final product and Design Thinking documentation on GitHub, and AI as an essential part of the solution. Keep evidence for creativity, commitment, justification of choices, explainability, and AI impact.
-
-
-## Topic documents
-
-- [Competitor research](Research/Competitor%20Research.md) — sourced desk research, product overlap and validation protocol.
-- [Problem context and evidence plan](Research/Problem%20Context%20and%20Evidence%20Plan.md) — current hypothesis, research methods and evidence labels.
-- [Shared student–lecturer user journey](Product%20Design/Shared%20Student-Lecturer%20User%20Journey.md) — proposed end-to-end journey, role boundaries and MVP acceptance criteria.
-- [Weekly deliverables Weeks 11–20](Planning/Weekly%20Deliverables.md) — team roadmap and separate individual requirements.
+The group rubric also calls for an approved plan, product and Design Thinking documentation in group GitHub, and AI as an essential part of the solution. Preserve evidence for creativity, commitment, justification, explainability and AI impact.
