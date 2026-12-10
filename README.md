@@ -23,8 +23,8 @@ Earlier proposal/team-contract framings remain available as source history. The 
 | --- | --- |
 | [General project outline](General%20project%20outline/README.md) | Original project framing, proposal, team contract and source material. |
 | [Planning](Planning/README.md) | Forward plan, milestones, requirements and weekly planning conventions. |
-| [Research](Research/) | Problem context, competitor intelligence and research evidence. |
-| [Product Design](Product%20Design/) | User journeys, service blueprint and prototype design criteria. |
+| [Research](Research/README.md) | Problem context, competitor intelligence and research evidence. |
+| [Product Design](Product%20Design/README.md) | User journeys, service blueprint and prototype design criteria. |
 | [Weekly Progress](Weekly%20Progress/README.md) | Actual progress, decisions, contributions, meetings and evidence for Weeks 11–20. |
 
 Keep source documents, assumptions, collected participant evidence, team decisions and supervisor approval distinguishable. Use links rather than keeping conflicting copies of the same living document. Do not commit secrets, identifiable participant data or private student work.
