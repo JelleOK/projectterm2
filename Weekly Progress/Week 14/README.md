@@ -5,29 +5,28 @@
 
 ## Focus
 
-Consolidate the V1.3 competitor review for the shared student–lecturer workflow and make next research steps testable.
+Consolidate the V1.3 competitor review and refine the shared student–lecturer journey into a testable concept.
 
 ## Progress and evidence
 
-- Reviewed Super_Intelligence_01_Competitive_Intelligence_V1.3_Referenced.docx and checked selected official product pages.
-- Expanded the competitor comparison to Turnitin Clarity, Cadmus, Grammarly Authorship, GPTZero, Copyleaks, FeedbackFruits and the ordinary LMS workflow.
+- Reviewed the referenced V1.3 competitive-intelligence and V1.0 user-journey documents; checked selected official product and journey-mapping sources.
+- Expanded competitor research to Turnitin Clarity, Cadmus, Grammarly Authorship, GPTZero, Copyleaks, FeedbackFruits and the ordinary LMS workflow. [Competitor research update](../../Research/Competitor%20Research%20Update%20-%20Week%2014.md)
+- Revised the user journey to V1.1 with separate student and lecturer journeys, a service blueprint, explicit assumptions, edge cases, privacy boundaries, acceptance criteria and an evaluation plan. [Shared Student–Lecturer User Journey V1.1](../../Product%20Design/Shared%20Student-Lecturer%20User%20Journey.md)
 - Clarified that D2L Lumi availability is configuration-dependent and Leiden University's Brightspace documentation does not establish this course's local configuration.
-- Added a D/P/U/T capability map, matched scenario, measurement definitions and decision gates.
-- **Evidence:** [Competitor research update](../../Research/Competitor%20Research%20Update%20-%20Week%2014.md) with source register.
-- This is desk research only. No product trials, local licence checks, interviews or user tests are reported as completed.
+- These are research/design deliverables. No local licence checks, interviews or product/usability tests are reported as completed.
 
 ## Design Thinking
 
 - **Empathize:** No new participant evidence collected; student and lecturer interviews remain open.
 - **Define:** The possible need remains a hypothesis: task-specific AI rules may leave edge cases unclear and the policy → question → clarification → declaration → review chain may be fragmented.
 - **Ideate:** “Living AI Policy Loop” remains a working label pending team agreement; its components already exist in products.
-- **Prototype:** The research update defines the workflow and scenario for comparison.
-- **Test:** Not conducted yet. Proposed comparison uses the same translation scenario in the ordinary LMS and two accessible products.
+- **Prototype:** The V1.1 journey specifies the future-state flow and system responses to test; it is not a working interface.
+- **Test:** Not conducted. The proposed comparison uses the same translation scenario in the ordinary LMS and accessible competitor tools.
 
 ## AI and responsible use
 
-- AI helped structure and synthesize the provided research and public vendor documentation.
-- Claims were checked against linked sources; interpretations and hypotheses are labelled separately.
+- AI helped structure and synthesize the provided research documents and public sources.
+- Product and methodology claims were checked against cited sources; interpretations and hypotheses are labelled separately.
 - No student or participant data was used. Synthetic scenario only is proposed for future tests.
 
 ## Decisions, feedback, and blockers
@@ -35,9 +34,10 @@ Consolidate the V1.3 competitor review for the shared student–lecturer workflo
 | Item | Evidence or feedback | Owner | Status |
 | --- | --- | --- | --- |
 | Confirm local Brightspace tenant, add-ons and test account | Local course configuration not verified | Team / institutional contact | Open |
-| Agree success thresholds before scenario tests | Thresholds remain open in V1.3 | Team + supervisor | Open |
-| Run matched scenario in LMS and two competitors | Protocol in research update | Team to assign | Open |
+| Agree success thresholds before scenario tests | Thresholds remain open | Team + supervisor | Open |
+| Run matched scenario in LMS and two competitors | Protocol in research update and V1.1 | Team to assign | Open |
 | Interview students and lecturers about real ambiguity/disclosure | No participant evidence collected yet | Team to assign | Open |
+| Confirm local privacy, accessibility and retention requirements | Not established by desk research | Team / institutional contact | Open |
 
 ## Contributions
 
@@ -48,7 +48,7 @@ Consolidate the V1.3 competitor review for the shared student–lecturer workflo
 ## Next steps
 
 - Confirm local tools, licences and test access.
-- Agree scenario rubric and success thresholds with the supervisor before testing.
+- Agree the scenario rubric and success thresholds with the supervisor before testing.
 - Run walkthroughs and distinguish direct observation from public documentation.
 - Recruit participants if feasible and report sample size and limitations.
 - Revisit differentiation using counterexamples from tools and interviews.
