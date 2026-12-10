@@ -1,9 +1,3 @@
 import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  output: "export",
-  basePath: "/projectterm2",
-  trailingSlash: true,
-};
-
+const nextConfig: NextConfig = {};
 export default nextConfig;
