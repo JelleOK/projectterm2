@@ -6,14 +6,38 @@ This branch establishes the first application foundation for Super Intelligence.
 
 This is a local demo, not a deployed or production-ready service. Role selection in the UI is only a demo switch; it is not authentication or authorization. The current demo stores its assignment in the browser's local storage, so changes are not shared across browsers or devices. No real student, teacher, course, or assignment data should be entered.
 
-## Run locally
+## Run the demo locally on Windows
 
-Requirements: Node.js 22 or later and npm.
+Requirements: Git, Node.js 22 or later, and npm.
 
-1. Copy .env.example to .env.local.
-2. Add the public Supabase URL and anon key only if you are configuring a separate development project. The current local demo does not connect to Supabase.
-3. Run npm install.
-4. Run npm run dev and open http://localhost:3000.
+Open PowerShell and run:
+
+
+i) git clone --branch sprint-01/integrated-application-foundation https://github.com/JelleOK/projectterm2.git
+
+ii) cd projectterm2
+
+iii) npm install --no-audit --no-fund --legacy-peer-deps
+
+iv) npm run dev
+
+Then open http://localhost:3000 in your browser. Keep the PowerShell window open while using the demo; press Ctrl+C in that window to stop it. No environment file, Supabase credentials, or Gemini API key is required for the current prototype.
+
+To get the latest changes later, open PowerShell in the cloned projectterm2 folder and run:
+
+
+git pull origin sprint-01/integrated-application-foundation
+
+Then restart the development server with npm run dev if it is not already running. Next.js applies most code changes automatically while the development server is running.
+
+## Monitor project progress
+
+- Sprint 01 pull request: https://github.com/JelleOK/projectterm2/pull/1 — team discussion, current status, and review.
+- Pull request commits: https://github.com/JelleOK/projectterm2/pull/1/commits — see what changed and when.
+- Pull request files changed: https://github.com/JelleOK/projectterm2/pull/1/files — inspect the code and documentation added to this sprint.
+- GitHub Actions checks: https://github.com/JelleOK/projectterm2/actions — follow automated validation. The workflow runs lint, typecheck, unit tests, Playwright, and a production build on branch pushes and pull requests.
+
+The pull request remains open for team review; it has not been merged. Green checks show that automated checks passed for the commit they tested. Checks for a newer commit may still be running.
 
 ## Available checks
 
@@ -23,7 +47,7 @@ Requirements: Node.js 22 or later and npm.
 - npm run test:e2e — Playwright browser tests (install Chromium first with npx playwright install chromium)
 - npm run build — production compilation
 
-The GitHub Actions workflow runs lint, typecheck, unit tests, Playwright, and a production build on pull requests and pushes to this branch.
+GitHub Actions runs these checks automatically.
 
 ## Supabase migration
 
