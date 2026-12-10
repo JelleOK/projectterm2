@@ -43,7 +43,7 @@ Bring first findings, an early concept/prototype, and questions. Capture feedbac
 
 | Date | Meeting / purpose | Attendees | Location / format | Time | Status |
 | --- | --- | --- | --- | --- | --- |
-| Tue 1 Dec 2026 | Project alignment, overall coordination and task allocation | Entire team | Online; all members were off campus | 12:00–16:30 (4.5 hours) | Completed |
+| Tue 1 Dec 2026 | Weekly online team meeting | Entire team | Online; all members were off campus | Time not provided | Completed |
 
 **Other meetings this week:** None reported.
 **Supervisor feedback and approval:** Not provided.
