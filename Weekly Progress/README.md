@@ -25,6 +25,7 @@ Each week page should capture:
 - actual progress, status and links to artifacts/commits;
 - evidence and source, sample/method where relevant, and limitations;
 - decisions, feedback, open questions and blockers;
+- **meetings:** date, attendees, online/on-campus format, time and duration, key decisions, actions and owners; mark upcoming meetings as planned until they happen;
 - each member's attributable contribution and required AI-use disclosure;
 - next actions with agreed owner and date.
 
