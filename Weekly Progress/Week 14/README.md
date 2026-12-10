@@ -12,8 +12,10 @@ Consolidate the V1.3 competitor review and refine the shared student–lecturer 
 - Reviewed the referenced V1.3 competitive-intelligence and V1.0 user-journey documents; checked selected official product and journey-mapping sources.
 - Expanded competitor research to Turnitin Clarity, Cadmus, Grammarly Authorship, GPTZero, Copyleaks, FeedbackFruits and the ordinary LMS workflow. [Competitor research update](../../Research/Competitor%20Research%20Update%20-%20Week%2014.md)
 - Revised the user journey to V1.1 with separate student and lecturer journeys, a service blueprint, explicit assumptions, edge cases, privacy boundaries, acceptance criteria and an evaluation plan. [Shared Student–Lecturer User Journey V1.1](../../Product%20Design/Shared%20Student-Lecturer%20User%20Journey.md)
+- Strengthened the Week 11–20 roadmap with artefact-level completion checks, priorities, dependencies, milestone gates, a technical baseline and separate group/individual deadlines. [Weekly deliverables and milestones](../../Planning/Weekly%20Deliverables.md)
+- Added repository navigation for planning and weekly evidence; the repo home links to the topic research and product-design documents.
 - Clarified that D2L Lumi availability is configuration-dependent and Leiden University's Brightspace documentation does not establish this course's local configuration.
-- These are research/design deliverables. No local licence checks, interviews or product/usability tests are reported as completed.
+- These are research/design/planning deliverables. No local licence checks, interviews or product/usability tests are reported as completed.
 
 ## Design Thinking
 
@@ -38,6 +40,7 @@ Consolidate the V1.3 competitor review and refine the shared student–lecturer 
 | Run matched scenario in LMS and two competitors | Protocol in research update and V1.1 | Team to assign | Open |
 | Interview students and lecturers about real ambiguity/disclosure | No participant evidence collected yet | Team to assign | Open |
 | Confirm local privacy, accessibility and retention requirements | Not established by desk research | Team / institutional contact | Open |
+| Confirm repository visibility meets course/team needs | GitHub currently shows the repository as public; no access-setting change made | Team / repository owner | Open |
 
 ## Contributions
 
@@ -52,6 +55,7 @@ Consolidate the V1.3 competitor review and refine the shared student–lecturer 
 - Run walkthroughs and distinguish direct observation from public documentation.
 - Recruit participants if feasible and report sample size and limitations.
 - Revisit differentiation using counterexamples from tools and interviews.
+- Confirm repository visibility before adding non-public materials.
 
 ## Meeting notes
 
