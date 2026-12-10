@@ -38,3 +38,11 @@ Week pages are planning and evidence templates; they do not claim that a milesto
 ## Rubric reminders
 
 Meet all three knock-out requirements: supervisor-approved plan, final product and Design Thinking documentation on GitHub, and AI as an essential part of the solution. Keep evidence for creativity, commitment, justification of choices, explainability, and AI impact.
+
+
+## Topic documents
+
+- [Competitor research](Research/Competitor%20Research.md) — sourced desk research, product overlap and validation protocol.
+- [Problem context and evidence plan](Research/Problem%20Context%20and%20Evidence%20Plan.md) — current hypothesis, research methods and evidence labels.
+- [Shared student–lecturer user journey](Product%20Design/Shared%20Student-Lecturer%20User%20Journey.md) — proposed end-to-end journey, role boundaries and MVP acceptance criteria.
+- [Weekly deliverables Weeks 11–20](Planning/Weekly%20Deliverables.md) — team roadmap and separate individual requirements.
