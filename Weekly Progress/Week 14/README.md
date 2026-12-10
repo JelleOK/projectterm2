@@ -100,9 +100,9 @@ Consolidate the V1.3 competitor review and refine the shared student–lecturer 
 
 | Date | Meeting / purpose | Attendees | Location / format | Time | Status |
 | --- | --- | --- | --- | --- | --- |
-| Tue 8 Dec 2026 | Weekly team meeting | Entire team | Not specified | Not provided | Completed |
+| Tue 8 Dec 2026 | Project alignment, overall coordination and task allocation | Entire team | Online | 12:00–16:30 (4.5 hours) | Completed |
 | Fri 11 Dec 2026 | Progress review and planning for next week | Entire team | On campus | 10:30–14:30 (planned, 4 hours) | Planned |
 
-**Tuesday follow-up:** meeting time and format were not included in the information provided.  
+**Tuesday:** online team meeting, 12:00–16:30 (4.5 hours).  
 **Friday follow-up:** update this entry after the meeting with decisions, feedback, and assigned actions.  
 **Supervisor feedback and approval:** Not provided.
