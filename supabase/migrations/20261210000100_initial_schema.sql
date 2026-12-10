@@ -97,7 +97,7 @@ alter table public.ai_policies enable row level security;
 alter table public.ai_policy_rules enable row level security;
 
 create policy "profile owner reads own profile" on public.profiles for select to authenticated using (id = auth.uid());
-create policy "profile owner updates own name only" on public.profiles for update to authenticated using (id = auth.uid()) with check (id = auth.uid());
+-- Profiles are read-only to end users; role changes require a trusted admin workflow.
 create policy "course teacher or enrolled student reads course" on public.courses for select to authenticated using (teacher_id = auth.uid() or public.si_is_enrolled(id));
 create policy "teacher creates own course" on public.courses for insert to authenticated with check (teacher_id = auth.uid() and public.si_is_teacher());
 create policy "teacher updates own course" on public.courses for update to authenticated using (teacher_id = auth.uid() and public.si_is_teacher()) with check (teacher_id = auth.uid() and public.si_is_teacher());
@@ -112,5 +112,5 @@ create policy "teacher manages policy rules" on public.ai_policy_rules for all t
 create policy "student reads rules of published policies" on public.ai_policy_rules for select to authenticated using (exists (select 1 from public.ai_policies p join public.assignments a on a.id = p.assignment_id where p.id = policy_id and p.publication_status = 'published' and a.publication_status = 'published' and public.si_is_enrolled(a.course_id)));
 
 revoke all on public.profiles, public.courses, public.course_memberships, public.assignments, public.ai_policies, public.ai_policy_rules from anon;
-grant select, update on public.profiles to authenticated;
+grant select on public.profiles to authenticated;
 grant select, insert, update, delete on public.courses, public.course_memberships, public.assignments, public.ai_policies, public.ai_policy_rules to authenticated;
