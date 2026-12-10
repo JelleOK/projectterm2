@@ -42,11 +42,50 @@ Consolidate the V1.3 competitor review and refine the shared student–lecturer 
 | Confirm local privacy, accessibility and retention requirements | Not established by desk research | Team / institutional contact | Open |
 | Confirm repository visibility meets course/team needs | GitHub currently shows the repository as public; no access-setting change made | Team / repository owner | Open |
 
-## Contributions
+## 4. Individual contributions
 
-- **Sofiia:** Not recorded in supplied materials.
-- **Jelle:** Not recorded in supplied materials.
-- **Quinten:** Not recorded in supplied materials.
+### Quinten — Competitive intelligence, product design and data research
+
+| Activity | Output / contribution |
+| --- | --- |
+| Extended competitor research | [Competitive Intelligence V1.3](../../Research/Competitive%20Intelligence%20V1.3.md) |
+| Competitor comparison and SWOT analysis | SWOT analysis of seven competitor groups and individual competitor SWOT profiles |
+| USP and opportunity research | Research into potential USPs, the Living AI Policy Loop and possible differentiation opportunities |
+| User journey development | [User Journey & Product Experience V1.0](../../Product%20Design/Shared%20Student-Lecturer%20User%20Journey.md) (revised to V1.1) |
+| Weekly project planning | [Weekly Artefacts & Milestones V1.1](../../Planning/Weekly%20Deliverables.md) |
+| Research direction | Reassessment of whether reconstructing the original dataset is relevant to the revised project direction |
+| Project documentation | Structured, separate research and planning documents |
+
+### Jelle — Technical feasibility and project management research
+
+| Activity | Output / contribution |
+| --- | --- |
+| Technical feasibility research | Investigation into the practical feasibility of Super Intelligence |
+| Project management research | Exploration of Trello for task allocation and progress tracking |
+| Team alignment | Contribution to technical and organisational project decisions |
+
+### Sofiia — User research and product concept validation
+
+| Activity | Output / contribution |
+| --- | --- |
+| Interview preparation | Interview questions for potential users |
+| Comparative product research | Investigation of the previous concept in comparison with the revised product |
+| Product direction research | Research supporting the transition towards responsible AI guidance |
+
+## 5. Weekly artefacts and outcomes
+
+| Artefact or outcome | Responsible | Status |
+| --- | --- | --- |
+| Competitive Intelligence V1.3 | Quinten | Completed |
+| User Journey & Product Experience V1.0 (revised to V1.1) | Quinten | Completed |
+| Weekly Artefacts & Milestones V1.1 | Quinten | Completed |
+| Technical Feasibility Research | Jelle | Research conducted |
+| Trello Exploration | Jelle | Investigated |
+| Interview Questions | Sofiia | Prepared |
+| Previous vs. Revised Concept Research | Sofiia | Research conducted |
+| Microsoft Teams communication channel with Rik | Team | Established |
+| Shared GitHub repository | Team | Established |
+| Transfer of existing project documentation to GitHub | Team | Partially completed |
 
 ## Next steps
 
@@ -57,9 +96,13 @@ Consolidate the V1.3 competitor review and refine the shared student–lecturer 
 - Revisit differentiation using counterexamples from tools and interviews.
 - Confirm repository visibility before adding non-public materials.
 
-## Meeting notes
+## Meeting log
 
-- **Date and attendees:** Not provided in supplied materials.
-- **Questions:** Does the local setup already support the proposed loop? Is a separate companion tool useful enough to justify added workflow?
-- **Supervisor/team feedback and approval:** Not provided.
-- **Actions and owners:** See table above; team still needs to assign owners.
+| Date | Meeting / purpose | Attendees | Location / format | Time | Status |
+| --- | --- | --- | --- | --- | --- |
+| Tue 8 Dec 2026 | Weekly team meeting | Entire team | Not specified | Not provided | Completed |
+| Fri 11 Dec 2026 | Progress review and planning for next week | Entire team | On campus | 10:30–14:30 (planned, 4 hours) | Planned |
+
+**Tuesday follow-up:** meeting time and format were not included in the information provided.  
+**Friday follow-up:** update this entry after the meeting with decisions, feedback, and assigned actions.  
+**Supervisor feedback and approval:** Not provided.
