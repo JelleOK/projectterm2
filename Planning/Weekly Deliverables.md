@@ -166,7 +166,7 @@ The team's supplied stack is the working baseline, not a guarantee of implementa
 | Area | Working choice | Validation / boundary |
 | --- | --- | --- |
 | Development / AI-assisted coding | Cursor or VS Code; Codex | Agree team practice; handle secrets safely. |
-| Version control / project management | Private GitHub repository; GitHub Projects | All members have access; use weekly evidence pages. |
+| Version control / project management | GitHub repository (visibility currently Public; confirm required access level before adding non-public materials); GitHub Projects | All members have access; use weekly evidence pages. |
 | Web app / frontend / language / styling | Next.js, React, TypeScript, Tailwind CSS | Confirm routes and deployment constraints early. |
 | Backend | Next.js server functions | Provider keys remain server-side; validate requests. |
 | Database / authentication / files | Supabase PostgreSQL, Supabase Auth, Supabase Storage | Test row-level security and access using synthetic data; confirm retention assumptions. |
