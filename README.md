@@ -13,9 +13,10 @@ Earlier proposal/team-contract framings remain available as source history. The 
 ## Start here
 
 1. [Planning guide](Planning/README.md) — how to use the plan and weekly records.
-2. [Weekly deliverables and milestones, Weeks 11–20](Planning/Weekly%20Deliverables.md) — outputs A01–A33, priority, dependencies, completion checks, milestone gates, software baseline and course deadlines.
-3. [Weekly Progress index](Weekly%20Progress/README.md) — actual work and evidence by week; planned work is not marked complete by default.
-4. [Project alignment and open decisions](General%20project%20outline/Project%20Alignment%20and%20Open%20Decisions.md) — scope, feasibility, research and supervisor questions.
+2. [Sprint 02 implementation status](SPRINT-02-IMPLEMENTATION.md) — living policy, student questions, teacher responses, class clarifications, persistence mode, migration, test gate and limitations.
+3. [Weekly deliverables and milestones, Weeks 11–20](Planning/Weekly%20Deliverables.md) — outputs A01–A33, priority, dependencies, completion checks, milestone gates, software baseline and course deadlines.
+4. [Weekly Progress index](Weekly%20Progress/README.md) — actual work and evidence by week; planned work is not marked complete by default.
+5. [Project alignment and open decisions](General%20project%20outline/Project%20Alignment%20and%20Open%20Decisions.md) — scope, feasibility, research and supervisor questions.
 
 ## Repository map
 
@@ -25,6 +26,7 @@ Earlier proposal/team-contract framings remain available as source history. The 
 | [Planning](Planning/README.md) | Forward plan, milestones, requirements and weekly planning conventions. |
 | [Research](Research/README.md) | Problem context, competitor intelligence and research evidence. |
 | [Product Design](Product%20Design/README.md) | User journeys, service blueprint and prototype design criteria. |
+| [Sprint 02 implementation](SPRINT-02-IMPLEMENTATION.md) | Implementation scope, data architecture, migration status and verification gate. |
 | [Weekly Progress](Weekly%20Progress/README.md) | Actual progress, decisions, contributions, meetings and evidence for Weeks 11–20. |
 
 Keep source documents, assumptions, collected participant evidence, team decisions and supervisor approval distinguishable. Use links rather than keeping conflicting copies of the same living document. Do not commit secrets, identifiable participant data or private student work.

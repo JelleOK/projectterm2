@@ -6,6 +6,7 @@ This folder contains the team's forward plan. Use the roadmap for **what is due 
 
 - [Weekly deliverables and milestones — Weeks 11–20](Weekly%20Deliverables.md) — weekly artefacts A01–A33, Must/Should/Stretch priorities, dependencies, milestone gates, technical baseline, course checkpoints and individual deadlines.
 - [Weekly progress records](../Weekly%20Progress/) — actual status, decisions, contributions, evidence and next actions, organised by course week.
+- [Sprint 02 implementation status](../SPRINT-02-IMPLEMENTATION.md) — implementation gate, migration review, verification commands and handoff to Sprint 03.
 
 ## Working rules
 
