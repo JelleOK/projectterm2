@@ -61,7 +61,7 @@ The E2E run used the installed Microsoft Edge browser through Playwright because
 
 ## Pull request and screenshots
 
-Create a separate, stacked PR from `sprint-02/living-ai-policy-communication` into `sprint-01/integrated-application-foundation`. Keep PR #1 open; do not merge either PR automatically. The E2E screenshots are checked in at `artifacts/sprint-02/student-policy.png` and `artifacts/sprint-02/teacher-communication-hub.png`. Do not claim a working deployment; online hosting is outside this sprint.
+Created stacked [PR #2](https://github.com/JelleOK/projectterm2/pull/2) from `sprint-02/living-ai-policy-communication` into `sprint-01/integrated-application-foundation`. PR #1 remains open; neither PR has been merged. The E2E screenshots are checked in at `artifacts/sprint-02/student-policy.png` and `artifacts/sprint-02/teacher-communication-hub.png`. No deployment is claimed; online hosting is outside this sprint.
 
 ## Sprint 03 handoff
 
