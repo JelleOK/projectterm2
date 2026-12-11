@@ -5,6 +5,7 @@ This folder contains the proposed experience and interaction requirements for th
 ## Documents
 
 - [Shared Student–Lecturer User Journey — V1.1](Shared%20Student-Lecturer%20User%20Journey.md) — separate student and lecturer journeys, service blueprint, decision rights, privacy boundaries, failure paths, prototype acceptance criteria and validation plan.
+- [Sprint 02 implementation status](../SPRINT-02-IMPLEMENTATION.md) — current policy editor, student questions, private responses and teacher-controlled class clarification behavior. The local demo is not evidence of secure real-user communication.
 
 ## How to use the journey
 

@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run lib/policy.test.ts",
+    "test": "vitest run lib/policy.test.ts lib/domain.test.ts",
     "test:watch": "vitest",
     "test:e2e": "playwright test"
   },
